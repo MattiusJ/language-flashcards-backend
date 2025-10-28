@@ -1,0 +1,11 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+__pycache__/
+*.py[cod]
+*.so
+
+pip-log.txt
+pip-delete-this-directory.txt
+Include/
+Lib/
+Scripts/
+pyvenv.cfg

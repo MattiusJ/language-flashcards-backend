@@ -1,0 +1,584 @@
+[
+    {
+        "word": "grande",
+        "english": "big",
+        "finnish": "suuri",
+        "index": 1
+    },
+    {
+        "word": "pequeno",
+        "english": "small",
+        "finnish": "pieni",
+        "index": 2
+    },
+    {
+        "word": "bonito",
+        "english": "beautiful",
+        "finnish": "kaunis",
+        "index": 3
+    },
+    {
+        "word": "feio",
+        "english": "ugly",
+        "finnish": "ruma",
+        "index": 4
+    },
+    {
+        "word": "rápido",
+        "english": "fast",
+        "finnish": "nopea",
+        "index": 5
+    },
+    {
+        "word": "lento",
+        "english": "slow",
+        "finnish": "hidas",
+        "index": 6
+    },
+    {
+        "word": "alto",
+        "english": "tall/high",
+        "finnish": "korkea",
+        "index": 7
+    },
+    {
+        "word": "baixo",
+        "english": "short/low",
+        "finnish": "matala",
+        "index": 8
+    },
+    {
+        "word": "novo",
+        "english": "new",
+        "finnish": "uusi",
+        "index": 9
+    },
+    {
+        "word": "velho",
+        "english": "old",
+        "finnish": "vanha",
+        "index": 10
+    },
+    {
+        "word": "bom",
+        "english": "good",
+        "finnish": "hyvä",
+        "index": 11
+    },
+    {
+        "word": "mau",
+        "english": "bad",
+        "finnish": "huono",
+        "index": 12
+    },
+    {
+        "word": "fácil",
+        "english": "easy",
+        "finnish": "helppo",
+        "index": 13
+    },
+    {
+        "word": "difícil",
+        "english": "difficult",
+        "finnish": "vaikea",
+        "index": 14
+    },
+    {
+        "word": "quente",
+        "english": "hot",
+        "finnish": "kuuma",
+        "index": 15
+    },
+    {
+        "word": "frio",
+        "english": "cold",
+        "finnish": "kylmä",
+        "index": 16
+    },
+    {
+        "word": "longo",
+        "english": "long",
+        "finnish": "pitkä",
+        "index": 17
+    },
+    {
+        "word": "curto",
+        "english": "short",
+        "finnish": "lyhyt",
+        "index": 18
+    },
+    {
+        "word": "feliz",
+        "english": "happy",
+        "finnish": "onnellinen",
+        "index": 19
+    },
+    {
+        "word": "triste",
+        "english": "sad",
+        "finnish": "surullinen",
+        "index": 20
+    },
+    {
+        "word": "forte",
+        "english": "strong",
+        "finnish": "vahva",
+        "index": 21
+    },
+    {
+        "word": "fraco",
+        "english": "weak",
+        "finnish": "heikko",
+        "index": 22
+    },
+    {
+        "word": "rico",
+        "english": "rich",
+        "finnish": "rikas",
+        "index": 23
+    },
+    {
+        "word": "pobre",
+        "english": "poor",
+        "finnish": "köyhä",
+        "index": 24
+    },
+    {
+        "word": "limpo",
+        "english": "clean",
+        "finnish": "puhdas",
+        "index": 25
+    },
+    {
+        "word": "sujo",
+        "english": "dirty",
+        "finnish": "likainen",
+        "index": 26
+    },
+    {
+        "word": "claro",
+        "english": "clear/light",
+        "finnish": "selkeä/vaalea",
+        "index": 27
+    },
+    {
+        "word": "escuro",
+        "english": "dark",
+        "finnish": "tumma",
+        "index": 28
+    },
+    {
+        "word": "cheio",
+        "english": "full",
+        "finnish": "täysi",
+        "index": 29
+    },
+    {
+        "word": "vazio",
+        "english": "empty",
+        "finnish": "tyhjä",
+        "index": 30
+    },
+    {
+        "word": "leve",
+        "english": "light (weight)",
+        "finnish": "kevyt",
+        "index": 31
+    },
+    {
+        "word": "pesado",
+        "english": "heavy",
+        "finnish": "raskas",
+        "index": 32
+    },
+    {
+        "word": "jovem",
+        "english": "young",
+        "finnish": "nuori",
+        "index": 33
+    },
+    {
+        "word": "inteligente",
+        "english": "intelligent",
+        "finnish": "älykäs",
+        "index": 34
+    },
+    {
+        "word": "estúpido",
+        "english": "stupid",
+        "finnish": "tyhmä",
+        "index": 35
+    },
+    {
+        "word": "amigável",
+        "english": "friendly",
+        "finnish": "ystävällinen",
+        "index": 36
+    },
+    {
+        "word": "sério",
+        "english": "serious",
+        "finnish": "vakava",
+        "index": 37
+    },
+    {
+        "word": "divertido",
+        "english": "funny",
+        "finnish": "hauska",
+        "index": 38
+    },
+    {
+        "word": "calmo",
+        "english": "calm",
+        "finnish": "rauhallinen",
+        "index": 39
+    },
+    {
+        "word": "nervoso",
+        "english": "nervous",
+        "finnish": "hermostunut",
+        "index": 40
+    },
+    {
+        "word": "barato",
+        "english": "cheap",
+        "finnish": "halpa",
+        "index": 41
+    },
+    {
+        "word": "caro",
+        "english": "expensive",
+        "finnish": "kallis",
+        "index": 42
+    },
+    {
+        "word": "largo",
+        "english": "wide",
+        "finnish": "leveä",
+        "index": 43
+    },
+    {
+        "word": "estreito",
+        "english": "narrow",
+        "finnish": "kapea",
+        "index": 44
+    },
+    {
+        "word": "importante",
+        "english": "important",
+        "finnish": "tärkeä",
+        "index": 45
+    },
+    {
+        "word": "simples",
+        "english": "simple",
+        "finnish": "yksinkertainen",
+        "index": 46
+    },
+    {
+        "word": "complexo",
+        "english": "complex",
+        "finnish": "monimutkainen",
+        "index": 47
+    },
+    {
+        "word": "lindo",
+        "english": "lovely",
+        "finnish": "ihana",
+        "index": 48
+    },
+    {
+        "word": "terrível",
+        "english": "terrible",
+        "finnish": "kauhea",
+        "index": 49
+    },
+    {
+        "word": "seguro",
+        "english": "safe",
+        "finnish": "turvallinen",
+        "index": 50
+    },
+    {
+        "word": "perigoso",
+        "english": "dangerous",
+        "finnish": "vaarallinen",
+        "index": 51
+    },
+    {
+        "word": "moderno",
+        "english": "modern",
+        "finnish": "nykyaikainen",
+        "index": 52
+    },
+    {
+        "word": "antigo",
+        "english": "ancient",
+        "finnish": "muinainen",
+        "index": 53
+    },
+    {
+        "word": "famoso",
+        "english": "famous",
+        "finnish": "kuuluisa",
+        "index": 54
+    },
+    {
+        "word": "desconhecido",
+        "english": "unknown",
+        "finnish": "tuntematon",
+        "index": 55
+    },
+    {
+        "word": "normal",
+        "english": "normal",
+        "finnish": "normaali",
+        "index": 56
+    },
+    {
+        "word": "especial",
+        "english": "special",
+        "finnish": "erityinen",
+        "index": 57
+    },
+    {
+        "word": "raro",
+        "english": "rare",
+        "finnish": "harvinainen",
+        "index": 58
+    },
+    {
+        "word": "comum",
+        "english": "common",
+        "finnish": "yleinen",
+        "index": 59
+    },
+    {
+        "word": "certo",
+        "english": "certain",
+        "finnish": "varma",
+        "index": 60
+    },
+    {
+        "word": "errado",
+        "english": "wrong",
+        "finnish": "väärä",
+        "index": 61
+    },
+    {
+        "word": "livre",
+        "english": "free",
+        "finnish": "vapaa",
+        "index": 62
+    },
+    {
+        "word": "ocupado",
+        "english": "busy",
+        "finnish": "kiireinen",
+        "index": 63
+    },
+    {
+        "word": "macio",
+        "english": "soft",
+        "finnish": "pehmeä",
+        "index": 64
+    },
+    {
+        "word": "duro",
+        "english": "hard",
+        "finnish": "kova",
+        "index": 65
+    },
+    {
+        "word": "doce",
+        "english": "sweet",
+        "finnish": "makea",
+        "index": 66
+    },
+    {
+        "word": "azedo",
+        "english": "sour",
+        "finnish": "hapan",
+        "index": 67
+    },
+    {
+        "word": "quente",
+        "english": "warm",
+        "finnish": "lämmin",
+        "index": 68
+    },
+    {
+        "word": "fresco",
+        "english": "fresh",
+        "finnish": "tuore",
+        "index": 69
+    },
+    {
+        "word": "seco",
+        "english": "dry",
+        "finnish": "kuiva",
+        "index": 70
+    },
+    {
+        "word": "molhado",
+        "english": "wet",
+        "finnish": "märkä",
+        "index": 71
+    },
+    {
+        "word": "gordo",
+        "english": "fat",
+        "finnish": "lihava",
+        "index": 72
+    },
+    {
+        "word": "magro",
+        "english": "thin",
+        "finnish": "laiha",
+        "index": 73
+    },
+    {
+        "word": "rico",
+        "english": "tasty",
+        "finnish": "maukas",
+        "index": 74
+    },
+    {
+        "word": "insípido",
+        "english": "tasteless",
+        "finnish": "mauton",
+        "index": 75
+    },
+    {
+        "word": "brilhante",
+        "english": "bright",
+        "finnish": "kirkas",
+        "index": 76
+    },
+    {
+        "word": "opaco",
+        "english": "dull",
+        "finnish": "himmeä",
+        "index": 77
+    },
+    {
+        "word": "silencioso",
+        "english": "quiet",
+        "finnish": "hiljainen",
+        "index": 78
+    },
+    {
+        "word": "barulhento",
+        "english": "noisy",
+        "finnish": "meluisa",
+        "index": 79
+    },
+    {
+        "word": "paciente",
+        "english": "patient",
+        "finnish": "kärsivällinen",
+        "index": 80
+    },
+    {
+        "word": "impaciente",
+        "english": "impatient",
+        "finnish": "kärsimätön",
+        "index": 81
+    },
+    {
+        "word": "gentil",
+        "english": "kind",
+        "finnish": "ystävällinen",
+        "index": 82
+    },
+    {
+        "word": "rude",
+        "english": "rude",
+        "finnish": "töykeä",
+        "index": 83
+    },
+    {
+        "word": "forte",
+        "english": "loud",
+        "finnish": "äänekäs",
+        "index": 84
+    },
+    {
+        "word": "fraco",
+        "english": "soft (sound)",
+        "finnish": "hiljainen",
+        "index": 85
+    },
+    {
+        "word": "elegante",
+        "english": "elegant",
+        "finnish": "tyylikäs",
+        "index": 86
+    },
+    {
+        "word": "desleixado",
+        "english": "sloppy",
+        "finnish": "huolimaton",
+        "index": 87
+    },
+    {
+        "word": "sábio",
+        "english": "wise",
+        "finnish": "viisas",
+        "index": 88
+    },
+    {
+        "word": "ignorante",
+        "english": "ignorant",
+        "finnish": "tietämätön",
+        "index": 89
+    },
+    {
+        "word": "útil",
+        "english": "useful",
+        "finnish": "hyödyllinen",
+        "index": 90
+    },
+    {
+        "word": "inútil",
+        "english": "useless",
+        "finnish": "hyödytön",
+        "index": 91
+    },
+    {
+        "word": "curioso",
+        "english": "curious",
+        "finnish": "utelia",
+        "index": 92
+    },
+    {
+        "word": "indiferente",
+        "english": "indifferent",
+        "finnish": "välinpitämätön",
+        "index": 93
+    },
+    {
+        "word": "corajoso",
+        "english": "brave",
+        "finnish": "rohkea",
+        "index": 94
+    },
+    {
+        "word": "covarde",
+        "english": "cowardly",
+        "finnish": "pelkurimainen",
+        "index": 95
+    },
+    {
+        "word": "generoso",
+        "english": "generous",
+        "finnish": "antelias",
+        "index": 96
+    },
+    {
+        "word": "egoísta",
+        "english": "selfish",
+        "finnish": "itsekäs",
+        "index": 97
+    }
+]
